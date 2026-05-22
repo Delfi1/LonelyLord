@@ -1,0 +1,11 @@
+[package]
+name = "server"
+version = "0.0.1"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+spacetimedb = { version = "2.2.0" }
+log = "0.4"
